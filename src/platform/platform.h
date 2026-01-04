@@ -1,0 +1,4 @@
+#ifndef COMMON_PLATFORM_H
+#define COMMON_PLATFORM_H
+
+#endif /* COMMON_PLATFORM_H */
